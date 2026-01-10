@@ -1,0 +1,12 @@
+
+Artificial Intelligence is a field of computer science that focuses on building machines capable of performing tasks that normally require human intelligence.
+
+Machine Learning is a subset of artificial intelligence where systems learn patterns from data instead of being explicitly programmed.
+
+Deep Learning uses neural networks with many layers to analyze complex patterns in data such as images, text, and audio.
+
+Generative AI refers to models that can create new content such as text, images, or music based on patterns learned from existing data.
+
+Transformers are neural network architectures designed to understand context in sequences and are widely used in natural language processing.
+
+GPT models generate text by predicting the next most likely word based on the previous context.
